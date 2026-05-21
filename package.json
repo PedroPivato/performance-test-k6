@@ -1,0 +1,13 @@
+{
+  "name": "testes-k6-performance",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:pizzas:grafana": "k6 run --out influxdb=http://localhost:8086/k6 tests/pizzas.js",
+    "test:users:grafana": "k6 run --out influxdb=http://localhost:8086/k6 tests/users.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
