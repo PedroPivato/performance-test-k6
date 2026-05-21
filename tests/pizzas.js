@@ -36,7 +36,7 @@ export function setup() {
 export default function(data) {
     const headers = {
         'Content-Type': 'application/json',
-        'Authorization': `Token ${data.token}`  // ← adicionou "Token " antes
+        'Authorization': `Token ${data.token}`  
     }
 
     group('Produtos (Pizzas)', () => {
